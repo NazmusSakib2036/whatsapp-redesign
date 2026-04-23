@@ -57,11 +57,12 @@ class VerificationScreen extends StatelessWidget {
                 Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 10),
                   child: PinCodeTextField(
+                      appContext: context,
                       length: 4,
                       animationType: AnimationType.fade,
                       animationDuration: Duration(milliseconds: 300),
                       autoDismissKeyboard: true,
-                      textInputType: TextInputType.number,
+                      keyboardType: TextInputType.number,
                       pinTheme: PinTheme(
                         shape: PinCodeFieldShape.underline,
                         activeColor: CustomColors().darkGreen,

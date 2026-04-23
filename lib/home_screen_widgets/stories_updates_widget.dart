@@ -41,7 +41,7 @@ class StoriesUpdates extends StatelessWidget {
                                 ),
                                 image: new DecorationImage(
                                   fit: BoxFit.cover,
-                                  image: AssetImage(user[index].dp),
+                                  image: AssetImage(user[index].dp!),
                                 ),
                               ),
                             ),
@@ -53,7 +53,7 @@ class StoriesUpdates extends StatelessWidget {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: <Widget>[
                               Text(
-                                user[index].name,
+                                user[index].name!,
                                 style: TextStyle(
                                   fontSize: 16,
                                   fontWeight: FontWeight.bold,
@@ -62,7 +62,7 @@ class StoriesUpdates extends StatelessWidget {
                               SizedBox(
                                 height: 5,
                               ),
-                              Text(user[index].status,
+                              Text(user[index].status!,
                                 style: TextStyle(
                                   color: Colors.grey,
                                 ),

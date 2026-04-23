@@ -1,14 +1,14 @@
 class User {
-  int id;
-  String name;
-  String msg;
-  String status;
-  String dp;
-  bool seenMsgs;
-  int unreadMsgs;
-  String isOnlineTime;
-  bool isOnline;
-  String missedCalls;
+  int? id;
+  String? name;
+  String? msg;
+  String? status;
+  String? dp;
+  bool? seenMsgs;
+  int? unreadMsgs;
+  String? isOnlineTime;
+  bool? isOnline;
+  String? missedCalls;
 
   User({
     this.id,

@@ -65,7 +65,7 @@ class ChatsTab extends StatelessWidget {
                                         ),
                                   image: new DecorationImage(
                                     fit: BoxFit.cover,
-                                    image: AssetImage(user[index].dp),
+                                    image: AssetImage(user[index].dp!),
                                   ),
                                 ),
                               ),
@@ -103,7 +103,7 @@ class ChatsTab extends StatelessWidget {
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: <Widget>[
                                 Text(
-                                  user[index].name,
+                                  user[index].name!,
                                   style: TextStyle(
                                     fontSize: 16,
                                     fontWeight: FontWeight.bold,
@@ -113,7 +113,7 @@ class ChatsTab extends StatelessWidget {
                                   height: 5,
                                 ),
                                 Text(
-                                  user[index].msg,
+                                  user[index].msg!,
                                   style: TextStyle(
                                     color: Colors.grey,
                                     fontWeight: user[index].seenMsgs == true
@@ -146,7 +146,7 @@ class ChatsTab extends StatelessWidget {
                                   height: 14,
                                 ),
                                 Text(
-                                  user[index].status,
+                                  user[index].status!,
                                   maxLines: 1,
                                   style:
                                       TextStyle(fontSize: 12, color: Colors.grey),

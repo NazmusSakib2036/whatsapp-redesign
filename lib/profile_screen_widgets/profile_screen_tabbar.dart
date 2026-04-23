@@ -11,7 +11,7 @@ class ProfileScreenTabBar extends StatefulWidget {
 
 class _ProfileScreenTabBarState extends State<ProfileScreenTabBar> with SingleTickerProviderStateMixin {
 
-  TabController _tabController;
+  late TabController _tabController;
 
   @override
   void initState() {

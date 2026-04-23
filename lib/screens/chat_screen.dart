@@ -5,7 +5,7 @@ import 'package:whatsappclone/model/message_model.dart';
 import 'package:whatsappclone/model/users_model.dart';
 
 class ChatScreen extends StatefulWidget {
-  final User user;
+  final User? user;
 
   ChatScreen({this.user});
 
@@ -44,7 +44,7 @@ class _ChatScreenState extends State<ChatScreen> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
           Text(
-            message.time,
+            message.time!,
             style: TextStyle(
               color: Colors.white70,
               fontSize: 16.0,
@@ -53,7 +53,7 @@ class _ChatScreenState extends State<ChatScreen> {
           ),
           SizedBox(height: 8.0),
           Text(
-            message.text,
+            message.text!,
             style: TextStyle(
               color: Colors.white,
               fontSize: 16.0,
@@ -113,7 +113,7 @@ class _ChatScreenState extends State<ChatScreen> {
                     ),
                     SizedBox(width: 12),
                     CircleAvatar(
-                      backgroundImage: AssetImage(widget.user.dp),
+                      backgroundImage: AssetImage(widget.user!.dp!),
                       maxRadius: 20,
                     ),
                     SizedBox(width: 15),
@@ -121,18 +121,18 @@ class _ChatScreenState extends State<ChatScreen> {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: <Widget>[
-                        Text(widget.user.name, style: TextStyle(
+                        Text(widget.user!.name!, style: TextStyle(
                           fontSize: 20,
                         fontWeight: FontWeight.w600,
                         ),
                         ),
                         SizedBox(height: 4),
-                        widget.user.isOnline == true ? Text(widget.user.isOnlineTime, style: TextStyle(
+                        widget.user!.isOnline == true ? Text(widget.user!.isOnlineTime!, style: TextStyle(
                           fontWeight: FontWeight.bold,
                           fontSize: 15,
                           color:Colors.green,
                         ),
-                        ) : Text(widget.user.isOnlineTime, style: TextStyle(
+                        ) : Text(widget.user!.isOnlineTime!, style: TextStyle(
                           fontWeight: FontWeight.bold,
                           fontSize: 15,
                           color:Colors.grey,
@@ -175,7 +175,7 @@ class _ChatScreenState extends State<ChatScreen> {
                     itemCount: messages.length,
                     itemBuilder: (BuildContext context, int index) {
                       final Message message = messages[index];
-                      final bool isMe = message.sender.id == currentUser.id;
+                      final bool isMe = message.sender!.id == currentUser.id;
                       return _buildMessage(message, isMe);
                     },
                   ),

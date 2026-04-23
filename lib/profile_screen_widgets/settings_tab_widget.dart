@@ -32,14 +32,14 @@ class SettingsTab extends StatelessWidget {
                         borderRadius: BorderRadius.circular(10),
                       ),
                       child: Icon(
-                        iconsList[index].mainIcon,
+                        iconsList[index].mainIcon!,
                         size: 30,
                         color: Colors.white,
                       ),
                     ),
                     SizedBox(width: 25),
                     Text(
-                      iconsList[index].title,
+                      iconsList[index].title!,
                       style: TextStyle(
                         fontSize: 22,
                         color: Colors.white,

@@ -37,7 +37,7 @@ class NewWidget extends StatelessWidget {
   final IconData icon;
 
   NewWidget(
-      {@required this.title, @required this.subtitle, @required this.icon});
+      {required this.title, required this.subtitle, required this.icon});
 
   @override
   Widget build(BuildContext context) {

@@ -9,7 +9,7 @@ class CustomNavigationBar extends StatefulWidget {
 }
 
 class _CustomNavigationBarState extends State<CustomNavigationBar> {
-  int _selectedIndex;
+  int? _selectedIndex;
 
   @override
   Widget build(BuildContext context) {

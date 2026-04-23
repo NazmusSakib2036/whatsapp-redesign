@@ -190,7 +190,7 @@ class _RegisterNumberScreenState extends State<RegisterNumberScreen> {
               ),
             ),
             actions: <Widget>[
-              FlatButton(
+              TextButton(
                 onPressed: () => Navigator.pop(context),
                 child: Text(
                   'OK',

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
 class IconsInfo{
-  String title;
-  IconData mainIcon;
+  String? title;
+  IconData? mainIcon;
 
   IconsInfo( {this.title, this.mainIcon});
 }

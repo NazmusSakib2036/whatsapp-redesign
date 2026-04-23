@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide SearchBar;
 import 'package:whatsappclone/home_screen_widgets/my_story_widget.dart';
 import 'package:whatsappclone/home_screen_widgets/search_bar_widget.dart';
 import 'package:whatsappclone/home_screen_widgets/stories_updates_widget.dart';

@@ -32,7 +32,7 @@ class CallsTab extends StatelessWidget {
                             shape: BoxShape.circle,
                             image: new DecorationImage(
                               fit: BoxFit.cover,
-                              image: AssetImage(user[index].dp),
+                              image: AssetImage(user[index].dp!),
                             ),
                           ),
                         ),
@@ -44,7 +44,7 @@ class CallsTab extends StatelessWidget {
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: <Widget>[
                                 Text(
-                                  user[index].name,
+                                  user[index].name!,
                                   style: TextStyle(
                                     fontSize: 16,
                                     fontWeight: FontWeight.bold,
@@ -53,7 +53,7 @@ class CallsTab extends StatelessWidget {
                                 SizedBox(
                                   height: 5,
                                 ),
-                                Text(user[index].missedCalls,
+                                Text(user[index].missedCalls!,
                                   style: TextStyle(
                                     fontSize: 16,
                                     fontWeight: FontWeight.w600,
@@ -64,7 +64,7 @@ class CallsTab extends StatelessWidget {
                             ),
                           ),
                         ),
-                        Text(user[index].status,
+                        Text(user[index].status!,
                           style: TextStyle(
                             fontSize: 12,
                             fontWeight: FontWeight.w600,
